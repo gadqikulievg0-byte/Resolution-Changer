@@ -1,0 +1,17 @@
+# Build results
+bin/
+obj/
+publish/
+installer_output/
+
+# User-specific files
+*.user
+*.suo
+
+# Runtime config (if you don't want to commit local settings)
+# config.json
+# state.json
+
+# IDE
+.vs/
+*.swp
