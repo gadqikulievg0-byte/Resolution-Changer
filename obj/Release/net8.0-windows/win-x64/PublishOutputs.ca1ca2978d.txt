@@ -1,0 +1,3 @@
+C:\Users\User\Projects\DisplayManager\bin\Release\net8.0-windows\win-x64\publish\DisplayManager.pdb
+C:\Users\User\Projects\DisplayManager\bin\Release\net8.0-windows\win-x64\publish\icon.ico
+C:\Users\User\Projects\DisplayManager\bin\Release\net8.0-windows\win-x64\publish\DisplayManager.exe

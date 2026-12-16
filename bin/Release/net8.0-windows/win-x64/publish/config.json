@@ -1,0 +1,23 @@
+{
+  "Profiles": [
+    {
+      "Name": "\u0420\u0430\u0431\u043E\u0447\u0438\u0439",
+      "Width": 1920,
+      "Height": 1080,
+      "Refresh": 60
+    },
+    {
+      "Name": "\u0426\u0435\u043B\u0435\u0432\u043E\u0439",
+      "Width": 1280,
+      "Height": 720,
+      "Refresh": 60
+    }
+  ],
+  "Default": {
+    "Name": "\u041F\u043E \u0443\u043C\u043E\u043B\u0447\u0430\u043D\u0438\u044E",
+    "Width": 1920,
+    "Height": 1080,
+    "Refresh": 60
+  },
+  "Theme": "dark"
+}
